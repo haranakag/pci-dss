@@ -1,11 +1,3 @@
-# 
-
-# 
-
-# 
-
-# 
-
 **Guia de Implementação e Conformidade PCI-DSS v4.0**
 
 Com Anexo Especializado em Ambientes Cloud  

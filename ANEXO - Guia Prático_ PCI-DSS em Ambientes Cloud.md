@@ -26,31 +26,32 @@ Em ambientes cloud, a responsabilidade pela segurança é **dividida** entre o p
 
 ### **Princípio Geral**
 
+```text
 ┌─────────────────────────────────────────────────────────┐  
 │           RESPONSABILIDADE DO CLIENTE                   │  
-│  "Segurança NA Nuvem"                                  │  
+│  "Segurança NA Nuvem"                                   │ 
 │                                                         │  
-│  • Dados do cliente (PAN, CVV, dados pessoais)        │  
-│  • Aplicações e código                                 │  
-│  • Identidade e acesso (IAM)                          │  
-│  • Configuração de sistemas operacionais              │  
-│  • Configuração de rede (Security Groups, NACLs)      │  
-│  • Criptografia de dados (em repouso e trânsito)      │  
-│  • Firewall de aplicação (WAF)                        │  
+│  • Dados do cliente (PAN, CVV, dados pessoais)          │  
+│  • Aplicações e código                                  │  
+│  • Identidade e acesso (IAM)                            │  
+│  • Configuração de sistemas operacionais                │  
+│  • Configuração de rede (Security Groups, NACLs)        │  
+│  • Criptografia de dados (em repouso e trânsito)        │  
+│  • Firewall de aplicação (WAF)                          │  
 └─────────────────────────────────────────────────────────┘  
                          ↕  
 ┌─────────────────────────────────────────────────────────┐  
 │        RESPONSABILIDADE DO PROVEDOR CLOUD               │  
-│  "Segurança DA Nuvem"                                  │  
+│  "Segurança DA Nuvem"                                   │  
 │                                                         │  
-│  • Hardware físico e infraestrutura                    │  
-│  • Data centers e segurança física                     │  
-│  • Rede física e virtualização                         │  
-│  • Hypervisor e isolamento entre tenants              │  
-│  • Serviços gerenciados (RDS, S3, etc.)               │  
-│  • Conformidade da infraestrutura base                 │
-
+│  • Hardware físico e infraestrutura                     │  
+│  • Data centers e segurança física                      │  
+│  • Rede física e virtualização                          │  
+│  • Hypervisor e isolamento entre tenants                │  
+│  • Serviços gerenciados (RDS, S3, etc.)                 │  
+│  • Conformidade da infraestrutura base                  │
 └─────────────────────────────────────────────────────────┘
+```
 
 ---
 
@@ -203,39 +204,40 @@ Independente do modelo (IaaS/PaaS/SaaS):
 
 ### **Arquitetura Completa para E-commerce PCI-Compliant**
 
+```text
                    INTERNET  
                        │  
                        ▼  
         ┌──────────────────────────┐  
         │   Amazon CloudFront      │  ← CDN com WAF  
-        │   \+ AWS WAF              │  
+        │   \+ AWS WAF             │  
         └──────────┬───────────────┘  
                    │  
                    ▼  
 ┌──────────────────────────────────────────────────┐  
 │              VPC 10.0.0.0/16                     │  
 │                                                  │  
-│  ┌─────────── PUBLIC SUBNETS ────────────┐     │  
-│  │  10.0.1.0/24  │  10.0.2.0/24          │     │  
-│  │               │                        │     │  
-│  │    ┌──────────▼────────┐              │     │  
-│  │    │  Application      │              │     │  
-│  │    │  Load Balancer    │ ← TLS 1.2+   │     │  
-│  │    │  (ALB)            │              │     │  
-│  │    └──────────┬────────┘              │     │  
-│  └───────────────┼─────────────────────────┘   │  
-│                  │                              │  
-│  ┌───────────────▼── PRIVATE SUBNETS (DMZ) ───┐│  
-│  │  10.0.10.0/24 │  10.0.11.0/24             ││  
-│  │               │                            ││  
-│  │    ┌──────────▼────────┐                  ││  
-│  │    │  Web Tier         │                  ││  
-│  │    │  (EC2 Auto Scaling│                  ││  
-│  │    │   \+ CloudWatch)   │ ← NÃO armazena  ││  
-│  │    │                   │   dados de cartão││  
-│  │    └──────────┬────────┘                  ││  
-│  └───────────────┼──────────────────────────────┘│  
-│                  │                              │  
+│  ┌─────────── PUBLIC SUBNETS ────────────┐       │  
+│  │  10.0.1.0/24  │  10.0.2.0/24          │       │  
+│  │               │                       │       │  
+│  │    ┌──────────▼────────┐              │       │  
+│  │    │  Application      │              │       │  
+│  │    │  Load Balancer    │ ← TLS 1.2+   │       │  
+│  │    │  (ALB)            │              │       │  
+│  │    └──────────┬────────┘              │       │  
+│  └───────────────┼─────────────────────────┘     │  
+│                  │                               │  
+│  ┌───────────────▼── PRIVATE SUBNETS (DMZ) ───┐  │  
+│  │  10.0.10.0/24 │  10.0.11.0/24              │  │  
+│  │               │                            │  │  
+│  │    ┌──────────▼────────┐                   │  │  
+│  │    │  Web Tier         │                   │  │  
+│  │    │  (EC2 Auto Scaling│                   │  │  
+│  │    │   \+ CloudWatch)  │ ← NÃO armazena    │  │  
+│  │    │                   │   dados de cartão │  │  
+│  │    └──────────┬────────┘                   │  │  
+│  └───────────────┼────────────────────────────┘  │  
+│                  │                               │  
 │  ┌───────────────▼─ PRIVATE SUBNETS (CDE) ────┐│  
 │  │  10.0.20.0/24 │  10.0.21.0/24             ││  
 │  │               │                            ││  
@@ -261,6 +263,7 @@ Independente do modelo (IaaS/PaaS/SaaS):
 │  │    └──────────────────┘                 │   │  
 │  └──────────────────────────────────────────┘   │  
 └──────────────────────────────────────────────────┘
+```
 
 SERVIÇOS DE SUPORTE:  
 ├─ AWS KMS: Gerenciamento de chaves de criptografia  
