@@ -5,231 +5,231 @@ Com Anexo Especializado em Ambientes Cloud
 
 # 
 
-**[1\. Introdução Executiva	5](#1.-introdução-executiva)**
+**1\. Introdução Executiva	5**
 
-[1.1 O que é o PCI-DSS e Por Que Ele é Crítico para o Negócio	5](#1.1-o-que-é-o-pci-dss-e-por-que-ele-é-crítico-para-o-negócio)
+1.1 O que é o PCI-DSS e Por Que Ele é Crítico para o Negócio	5
 
-[Além das Multas: O Verdadeiro Impacto nos Negócios	5](#além-das-multas:-o-verdadeiro-impacto-nos-negócios)
+Além das Multas: O Verdadeiro Impacto nos Negócios	5
 
-[O PCI-DSS Como Pilar de Governança	5](#o-pci-dss-como-pilar-de-governança)
+O PCI-DSS Como Pilar de Governança	5
 
-[1.2 Quem Precisa Estar em Conformidade	5](#1.2-quem-precisa-estar-em-conformidade)
+1.2 Quem Precisa Estar em Conformidade	5
 
-[Merchants (Comerciantes)	5](#merchants-\(comerciantes\))
+Merchants (Comerciantes)	5
 
-[Service Providers (Provedores de Serviço)	6](#service-providers-\(provedores-de-serviço\))
+Service Providers (Provedores de Serviço)	6
 
-[1.3 PCI-DSS v3.2.1 vs. v4.0 \- Evolução Estratégica	6](#1.3-pci-dss-v3.2.1-vs.-v4.0---evolução-estratégica)
+1.3 PCI-DSS v3.2.1 vs. v4.0 \- Evolução Estratégica	6
 
-[Principais Mudanças Filosóficas	6](#principais-mudanças-filosóficas)
+Principais Mudanças Filosóficas	6
 
-[Novos Requisitos Críticos na v4.0	7](#novos-requisitos-críticos-na-v4.0)
+Novos Requisitos Críticos na v4.0	7
 
-[1\. Autenticação Multifator (MFA) Expandida	7](#1.-autenticação-multifator-\(mfa\)-expandida)
+1\. Autenticação Multifator (MFA) Expandida	7
 
-[2\. Proteção Contra E-Skimming (Magecart)	7](#2.-proteção-contra-e-skimming-\(magecart\))
+2\. Proteção Contra E-Skimming (Magecart)	7
 
-[3\. Gerenciamento de Conta e Autenticação	7](#3.-gerenciamento-de-conta-e-autenticação)
+3\. Gerenciamento de Conta e Autenticação	7
 
-[4\. Criptografia e Gerenciamento de Chaves	7](#4.-criptografia-e-gerenciamento-de-chaves)
+4\. Criptografia e Gerenciamento de Chaves	7
 
-[5\. Segmentação de Rede	7](#5.-segmentação-de-rede)
+5\. Segmentação de Rede	7
 
-[6\. Controles de Acesso Baseados em Função	8](#6.-controles-de-acesso-baseados-em-função)
+6\. Controles de Acesso Baseados em Função	8
 
-[Abordagem Personalizada (Customized Approach)	8](#abordagem-personalizada-\(customized-approach\))
+Abordagem Personalizada (Customized Approach)	8
 
-[**2\. Níveis de Conformidade e Documentação	8**](#2.-níveis-de-conformidade-e-documentação)
+**2\. Níveis de Conformidade e Documentação	8**
 
-[2.1 Matriz de Níveis de Validação	9](#2.1-matriz-de-níveis-de-validação)
+2.1 Matriz de Níveis de Validação	9
 
-[Para Merchants (Comerciantes)	9](#para-merchants-\(comerciantes\))
+Para Merchants (Comerciantes)	9
 
-[Para Service Providers	9](#para-service-providers)
+Para Service Providers	9
 
-[2.2 Tipos de Documentação de Conformidade	10](#2.2-tipos-de-documentação-de-conformidade)
+2.2 Tipos de Documentação de Conformidade	10
 
-[Self-Assessment Questionnaire (SAQ)	10](#self-assessment-questionnaire-\(saq\))
+Self-Assessment Questionnaire (SAQ)	10
 
-[Report on Compliance (ROC)	10](#report-on-compliance-\(roc\))
+Report on Compliance (ROC)	10
 
-[Attestation of Compliance (AOC)	11](#attestation-of-compliance-\(aoc\))
+Attestation of Compliance (AOC)	11
 
-[2.3 Matriz de SAQs \- Qual Se Aplica ao Seu Cenário?	11](#2.3-matriz-de-saqs---qual-se-aplica-ao-seu-cenário?)
+2.3 Matriz de SAQs \- Qual Se Aplica ao Seu Cenário?	11
 
-[Tabela Comparativa de SAQs	11](#tabela-comparativa-de-saqs)
+Tabela Comparativa de SAQs	11
 
-[Descrições Detalhadas dos SAQs Mais Comuns	12](#descrições-detalhadas-dos-saqs-mais-comuns)
+Descrições Detalhadas dos SAQs Mais Comuns	12
 
-[SAQ A \- E-commerce com Redirect Total	12](#saq-a---e-commerce-com-redirect-total)
+SAQ A \- E-commerce com Redirect Total	12
 
-[SAQ A-EP \- E-commerce Parcialmente Terceirizado	13](#saq-a-ep---e-commerce-parcialmente-terceirizado)
+SAQ A-EP \- E-commerce Parcialmente Terceirizado	13
 
-[**3\. Mergulho Profundo nos 12 Requisitos	18**](#3.-mergulho-profundo-nos-12-requisitos)
+**3\. Mergulho Profundo nos 12 Requisitos	18**
 
-[Estrutura dos 6 Objetivos	18](#estrutura-dos-6-objetivos)
+Estrutura dos 6 Objetivos	18
 
-[Requisito 1: Install and Maintain Network Security Controls	19](#requisito-1:-install-and-maintain-network-security-controls)
+Requisito 1: Install and Maintain Network Security Controls	19
 
-[Objetivo Principal	19](#objetivo-principal)
+Objetivo Principal	19
 
-[O Que É Exigido (Explicação Técnica)	19](#o-que-é-exigido-\(explicação-técnica\))
+O Que É Exigido (Explicação Técnica)	19
 
-[1.1 \- Processos e Configurações de Firewall	19](#1.1---processos-e-configurações-de-firewall)
+1.1 \- Processos e Configurações de Firewall	19
 
-[1.2 \- Network Segmentation	19](#1.2---network-segmentation)
+1.2 \- Network Segmentation	19
 
-[Exemplo Prático: Certo vs. Errado	20](#exemplo-prático:-certo-vs.-errado)
+Exemplo Prático: Certo vs. Errado	20
 
-[❌ ERRADO \- Configuração Insegura	20](#❌-errado---configuração-insegura)
+❌ ERRADO \- Configuração Insegura	20
 
-[✅ CORRETO \- Configuração Segura	20](#✅-correto---configuração-segura)
+✅ CORRETO \- Configuração Segura	20
 
-[Requisito 2: Apply Secure Configurations to All System Components	24](#requisito-2:-apply-secure-configurations-to-all-system-components)
+Requisito 2: Apply Secure Configurations to All System Components	24
 
-[Objetivo Principal	24](#objetivo-principal-1)
+Objetivo Principal	24
 
-[O Que É Exigido	24](#o-que-é-exigido)
+O Que É Exigido	24
 
-[2.1 \- Processos de Hardening	24](#2.1---processos-de-hardening)
+2.1 \- Processos de Hardening	24
 
-[Exemplo Prático: Certo vs. Errado	25](#exemplo-prático:-certo-vs.-errado-1)
+Exemplo Prático: Certo vs. Errado	25
 
-[❌ ERRADO \- Servidor Web Padrão	25](#❌-errado---servidor-web-padrão)
+❌ ERRADO \- Servidor Web Padrão	25
 
-[✅ CORRETO \- Servidor Web Hardened	25](#✅-correto---servidor-web-hardened)
+✅ CORRETO \- Servidor Web Hardened	25
 
-[Exemplo Cloud: AWS EC2 Hardening	28](#exemplo-cloud:-aws-ec2-hardening)
+Exemplo Cloud: AWS EC2 Hardening	28
 
-[❌ ERRADO \- EC2 com AMI Padrão	28](#❌-errado---ec2-com-ami-padrão)
+❌ ERRADO \- EC2 com AMI Padrão	28
 
-[✅ CORRETO \- EC2 Hardened com CIS	28](#✅-correto---ec2-hardened-com-cis)
+✅ CORRETO \- EC2 Hardened com CIS	28
 
-[Requisito 3: Protect Stored Account Data	32](#requisito-3:-protect-stored-account-data)
+Requisito 3: Protect Stored Account Data	32
 
-[Objetivo Principal	32](#objetivo-principal-2)
+Objetivo Principal	32
 
-[Regra de Ouro: NÃO ARMAZENE SE NÃO PRECISAR	32](#regra-de-ouro:-não-armazene-se-não-precisar)
+Regra de Ouro: NÃO ARMAZENE SE NÃO PRECISAR	32
 
-[O Que É Exigido	32](#o-que-é-exigido-1)
+O Que É Exigido	32
 
-[3.1 \- Política de Retenção	32](#3.1---política-de-retenção)
+3.1 \- Política de Retenção	32
 
-[3.4 \- Criptografia de PAN	32](#3.4---criptografia-de-pan)
+3.4 \- Criptografia de PAN	32
 
-[Exemplo Prático: Certo vs. Errado	33](#exemplo-prático:-certo-vs.-errado-2)
+Exemplo Prático: Certo vs. Errado	33
 
-[❌ ERRADO \- Armazenamento Inseguro de Cartões	33](#❌-errado---armazenamento-inseguro-de-cartões)
+❌ ERRADO \- Armazenamento Inseguro de Cartões	33
 
-[✅ CORRETO \- Tokenização com Gateway de Pagamento	34](#✅-correto---tokenização-com-gateway-de-pagamento)
+✅ CORRETO \- Tokenização com Gateway de Pagamento	34
 
-[✅ ALTERNATIVA \- Se PRECISAR Armazenar (Billing Recorrente)	38](#✅-alternativa---se-precisar-armazenar-\(billing-recorrente\))
+✅ ALTERNATIVA \- Se PRECISAR Armazenar (Billing Recorrente)	38
 
-[Comparação: Tokenização vs. Criptografia	43](#comparação:-tokenização-vs.-criptografia)
+Comparação: Tokenização vs. Criptografia	43
 
-[Requisito 4: Protect Cardholder Data with Strong Cryptography During Transmission Over Open, Public Networks	44](#requisito-4:-protect-cardholder-data-with-strong-cryptography-during-transmission-over-open,-public-networks)
+Requisito 4: Protect Cardholder Data with Strong Cryptography During Transmission Over Open, Public Networks	44
 
-[Objetivo Principal	44](#objetivo-principal-3)
+Objetivo Principal	44
 
-[O Que É Exigido	44](#o-que-é-exigido-2)
+O Que É Exigido	44
 
-[4.2 \- Criptografia em Trânsito	44](#4.2---criptografia-em-trânsito)
+4.2 \- Criptografia em Trânsito	44
 
-[Exemplo Prático: Certo vs. Errado	45](#exemplo-prático:-certo-vs.-errado-3)
+Exemplo Prático: Certo vs. Errado	45
 
-[❌ ERRADO \- Configuração TLS Fraca	45](#❌-errado---configuração-tls-fraca)
+❌ ERRADO \- Configuração TLS Fraca	45
 
-[✅ CORRETO \- Configuração TLS Moderna e Segura	46](#✅-correto---configuração-tls-moderna-e-segura)
+✅ CORRETO \- Configuração TLS Moderna e Segura	46
 
-[Impacto Cloud: AWS Application Load Balancer	48](#impacto-cloud:-aws-application-load-balancer)
+Impacto Cloud: AWS Application Load Balancer	48
 
-[Requisito 5-6: Protect All Systems and Networks from Malicious Software and Develop and Maintain Secure Systems and Software	50](#requisito-5-6:-protect-all-systems-and-networks-from-malicious-software-and-develop-and-maintain-secure-systems-and-software)
+Requisito 5-6: Protect All Systems and Networks from Malicious Software and Develop and Maintain Secure Systems and Software	50
 
-[Requisito 5: Antimalware	50](#requisito-5:-antimalware)
+Requisito 5: Antimalware	50
 
-[Requisito 6: Código Seguro e Gestão de Vulnerabilidades	50](#requisito-6:-código-seguro-e-gestão-de-vulnerabilidades)
+Requisito 6: Código Seguro e Gestão de Vulnerabilidades	50
 
-[6.2 \- Identificar e Corrigir Vulnerabilidades	51](#6.2---identificar-e-corrigir-vulnerabilidades)
+6.2 \- Identificar e Corrigir Vulnerabilidades	51
 
-[6.4 \- Desenvolver Código Seguro	51](#6.4---desenvolver-código-seguro)
+6.4 \- Desenvolver Código Seguro	51
 
-[Requisito 7-9: Restrict Access to System Components and Cardholder Data by Business Need to Know	54](#requisito-7-9:-restrict-access-to-system-components-and-cardholder-data-by-business-need-to-know)
+Requisito 7-9: Restrict Access to System Components and Cardholder Data by Business Need to Know	54
 
-[Requisito 7: Controle de Acesso Baseado em Função (RBAC)	54](#requisito-7:-controle-de-acesso-baseado-em-função-\(rbac\))
+Requisito 7: Controle de Acesso Baseado em Função (RBAC)	54
 
-[Requisito 8: Identificar Usuários e Autenticar Acesso	54](#requisito-8:-identificar-usuários-e-autenticar-acesso)
+Requisito 8: Identificar Usuários e Autenticar Acesso	54
 
-[8.3 \- Senhas Fortes	54](#8.3---senhas-fortes)
+8.3 \- Senhas Fortes	54
 
-[8.4 \- MFA Expandido	54](#8.4---mfa-expandido)
+8.4 \- MFA Expandido	54
 
-[Requisito 9: Restringir Acesso Físico a Dados de Cartão	56](#requisito-9:-restringir-acesso-físico-a-dados-de-cartão)
+Requisito 9: Restringir Acesso Físico a Dados de Cartão	56
 
-[Requisito 10-11: Log All Access and Regularly Monitor and Test Networks	57](#requisito-10-11:-log-all-access-and-regularly-monitor-and-test-networks)
+Requisito 10-11: Log All Access and Regularly Monitor and Test Networks	57
 
-[Requisito 10: Log e Monitorar Todos os Acessos	57](#requisito-10:-log-e-monitorar-todos-os-acessos)
+Requisito 10: Log e Monitorar Todos os Acessos	57
 
-[Requisito 11: Testes de Segurança Regulares	59](#requisito-11:-testes-de-segurança-regulares)
+Requisito 11: Testes de Segurança Regulares	59
 
-[11.3 \- Testes de Penetração	59](#11.3---testes-de-penetração)
+11.3 \- Testes de Penetração	59
 
-[11.4 \- Detecção de Intrusão/Prevenção	59](#11.4---detecção-de-intrusão/prevenção)
+11.4 \- Detecção de Intrusão/Prevenção	59
 
-[11.5 \- Monitoramento de Integridade de Arquivos (FIM)	59](#11.5---monitoramento-de-integridade-de-arquivos-\(fim\))
+11.5 \- Monitoramento de Integridade de Arquivos (FIM)	59
 
-[Passo 2.2: Priorizar Gaps	68](#passo-2.2:-priorizar-gaps)
+Passo 2.2: Priorizar Gaps	68
 
-[Fase 3: Remediação (Mês 3-6)	69](#fase-3:-remediação-\(mês-3-6\))
+Fase 3: Remediação (Mês 3-6)	69
 
-[Passo 3.1: Quick Wins (Primeiras 2 Semanas)	69](#passo-3.1:-quick-wins-\(primeiras-2-semanas\))
+Passo 3.1: Quick Wins (Primeiras 2 Semanas)	69
 
-[Passo 3.2: Implementações de Médio Prazo (Mês 1-3)	69](#passo-3.2:-implementações-de-médio-prazo-\(mês-1-3\))
+Passo 3.2: Implementações de Médio Prazo (Mês 1-3)	69
 
-[Passo 3.3: Projetos de Longo Prazo (Mês 3-6)	70](#passo-3.3:-projetos-de-longo-prazo-\(mês-3-6\))
+Passo 3.3: Projetos de Longo Prazo (Mês 3-6)	70
 
-[Fase 4: Validação e Certificação (Mês 6-7)	70](#fase-4:-validação-e-certificação-\(mês-6-7\))
+Fase 4: Validação e Certificação (Mês 6-7)	70
 
-[Passo 4.1: Pre-Audit Readiness Check	70](#passo-4.1:-pre-audit-readiness-check)
+Passo 4.1: Pre-Audit Readiness Check	70
 
-[Passo 4.2: Scans de Vulnerabilidade (ASV)	70](#passo-4.2:-scans-de-vulnerabilidade-\(asv\))
+Passo 4.2: Scans de Vulnerabilidade (ASV)	70
 
-[Passo 4.3: Auditoria (ROC) ou Completar SAQ	70](#passo-4.3:-auditoria-\(roc\)-ou-completar-saq)
+Passo 4.3: Auditoria (ROC) ou Completar SAQ	70
 
-[Passo 4.4: Submissão de AOC	71](#passo-4.4:-submissão-de-aoc)
+Passo 4.4: Submissão de AOC	71
 
-[Fase 5: Manutenção Contínua (Contínuo)	71](#fase-5:-manutenção-contínua-\(contínuo\))
+Fase 5: Manutenção Contínua (Contínuo)	71
 
-[Tarefas Trimestrais:	71](#tarefas-trimestrais:)
+Tarefas Trimestrais:	71
 
-[Tarefas Anuais:	71](#tarefas-anuais:)
+Tarefas Anuais:	71
 
-[Contínuo:	71](#contínuo:)
+Contínuo:	71
 
-[**6\. Boas Práticas e Erros Comuns	72**](#6.-boas-práticas-e-erros-comuns)
+**6\. Boas Práticas e Erros Comuns	72**
 
-[Os 5 Maiores Erros que Causam Falhas na Auditoria	72](#os-5-maiores-erros-que-causam-falhas-na-auditoria)
+Os 5 Maiores Erros que Causam Falhas na Auditoria	72
 
-[Erro \#1: Armazenar Dados Proibidos	72](#erro-#1:-armazenar-dados-proibidos)
+Erro \#1: Armazenar Dados Proibidos	72
 
-[Erro \#3: Falta de Evidências	74](#erro-#3:-falta-de-evidências)
+Erro \#3: Falta de Evidências	74
 
-[Erro \#4: Subestimar Requisitos de Service Providers	74](#erro-#4:-subestimar-requisitos-de-service-providers)
+Erro \#4: Subestimar Requisitos de Service Providers	74
 
-[Erro \#5: MFA Inadequado ou Mal Implementado	74](#erro-#5:-mfa-inadequado-ou-mal-implementado)
+Erro \#5: MFA Inadequado ou Mal Implementado	74
 
-[Boas Práticas: Tokenização e P2PE	75](#boas-práticas:-tokenização-e-p2pe)
+Boas Práticas: Tokenização e P2PE	75
 
-[Tokenização	75](#tokenização)
+Tokenização	75
 
-[Recursos Adicionais	80](#recursos-adicionais)
+Recursos Adicionais	80
 
-[Documentação Oficial:	80](#documentação-oficial:)
+Documentação Oficial:	80
 
-[Ferramentas:	80](#ferramentas:)
+Ferramentas:	80
 
-[Treinamento:	80](#treinamento:)
+Treinamento:	80
 
-[Mensagem Final	80](#mensagem-final)
+Mensagem Final	80
 
 # **1\. Introdução Executiva** {#1.-introdução-executiva}
 
